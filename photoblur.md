@@ -1,19 +1,22 @@
 # PhotoBlur
 
-Unggah foto untuk memburamkan wajah secara otomatis.
+PhotoBlur adalah photobooth di browser. Pose peace memicu pengambilan dua atau empat foto. Hasilnya bisa diberi bingkai, stiker, teks, dan efek sebelum diunduh sebagai PNG.
 
-Alur aplikasi berfokus pada unggah foto dan mengambil hasil pemrosesan. Antarmuka memakai React, dengan layanan pemrosesan yang dihubungkan melalui Express.
+Frontend membuka kamera dan mengirim frame ke layanan Flask untuk mendeteksi pose tangan. Editor memakai Canvas untuk mengatur tata letak dan memberi efek pada foto.
 
 ## Tautan
 
-- [Buka PhotoBlur](https://photoblur-production.up.railway.app/)
+- [Panduan menjalankan secara lokal](https://github.com/akbar875/PhotoBlur#instalasi-python)
 - [Kode sumber](https://github.com/akbar875/PhotoBlur)
+
+Demo publik Railway saat ini mengembalikan 404.
 
 ## Teknologi dan metode
 
-- React
-- Express
-- Node.js
+- HTML, CSS, dan JavaScript
+- Browser Camera API dan Canvas API
+- Python dan Flask
+- MediaPipe dan OpenCV
 
 ## Komposisi bahasa
 
