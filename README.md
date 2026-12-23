@@ -5,6 +5,7 @@
 ## Proyek
 
 - [SIPFAS](./sipfas.md)
+- [SimpanDulu](./simpandulu.md)
 - [PhotoBlur](./photoblur.md)
 - [Garapan](./garapan.md)
 - [MatchaMa](./matchama.md)
