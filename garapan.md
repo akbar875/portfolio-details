@@ -6,7 +6,7 @@ Rancangan menampilkan kategori layanan, daftar proyek yang tersedia, dan navigas
 
 ## Tautan
 
-- [Lihat rancangan](https://akbar875.github.io/portfolio-akbar/garapan.jpg)
+- [Lihat rancangan](https://portfolio-akbar-vercel.vercel.app/garapan.jpg)
 Kode sumber belum tersedia.
 
 ## Teknologi dan metode

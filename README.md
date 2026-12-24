@@ -1,6 +1,6 @@
 # Detail portofolio Akbar Fitri Andhika
 
-[Lihat portofolio](https://akbar875.github.io/portfolio-akbar/)
+[Lihat portofolio](https://portfolio-akbar-vercel.vercel.app/)
 
 ## Proyek
 
